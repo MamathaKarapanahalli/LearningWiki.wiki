@@ -8,7 +8,7 @@
 
 
 | **Feature** |
---- | ---
+--- | 
 |Table|
 |File Upload|
 |Image insertion|
