@@ -16,5 +16,6 @@
 
 ![Orange](https://github.com/MamathaKarapanahalli/LearningWiki/blob/main/fruit.jpg)
 
+[Send me a mail](contact.mamathak@gmail.com)
 
-[](contact.mamathak@gmail.com)
+[Search](www.google.co.in)
