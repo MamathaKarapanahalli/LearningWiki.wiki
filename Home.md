@@ -12,3 +12,5 @@
 |Table|
 |File Upload|
 |Image insertion|
+
+[](https://github.com/MamathaKarapanahalli/LearningWiki/blob/main/fruit.jpg)
