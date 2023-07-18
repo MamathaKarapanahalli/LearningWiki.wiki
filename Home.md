@@ -13,4 +13,4 @@
 |File Upload|
 |Image insertion|
 
-[](https://github.com/MamathaKarapanahalli/LearningWiki/blob/main/fruit.jpg)
+![Orange](https://github.com/MamathaKarapanahalli/LearningWiki/blob/main/fruit.jpg)
