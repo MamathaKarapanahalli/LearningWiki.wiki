@@ -12,5 +12,9 @@
 |Table|
 |File Upload|
 |Image insertion|
+|Create Link|
 
 ![Orange](https://github.com/MamathaKarapanahalli/LearningWiki/blob/main/fruit.jpg)
+
+
+[Send me an email](contact.mamathak@gmail.com)
