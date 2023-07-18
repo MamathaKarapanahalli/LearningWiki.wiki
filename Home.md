@@ -13,6 +13,8 @@
 
 [5. Table of Content example](#table-of-content-example)
 
+[6. Embedding Youtube video with thumbnail](#youtube-video-with-thumbnail)
+
 ## Learning Markdown
 
 ### Markdown is one of the markup languages used to create GitHub wiki pages. It is a very simple set of syntaxes that can be easily learnt by someone without any prior tech background. 
@@ -39,3 +41,13 @@
 
 ### Table of Content example 
 On clicking this topic in the TOC, you will be redirected here. This section will give a demo of cross-referencing inside the GitHub Wiki page. 
+
+### Youtube video with thumbnail
+
+GitHub for Documentation, by Rhonda Glennon
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=812E14gFgb4">
+         <img src="https://img.youtube.com/vi/812E14gFgb4/0.jpg" style="width:100%;">
+      </a>
+</div>
